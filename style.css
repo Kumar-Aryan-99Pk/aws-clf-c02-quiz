@@ -104,6 +104,7 @@ h1 {
   height: 100%;
   width: 0%;
   background: #22c55e;
+  border-radius: 6px;
 }
 
 #toggle-score,#toggle-weight,#retry-btn{
