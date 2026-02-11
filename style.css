@@ -136,3 +136,39 @@ h1 {
     text-decoration: none;
     font-weight: 600;
 }
+@media (max-width: 600px) {
+  body {
+    padding: 15px 10px;
+    align-items: flex-start;
+  }
+
+  .quiz-container {
+    padding: 20px 15px;
+    margin-bottom: 140px;
+  }
+
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  #question {
+    font-size: 1.2rem;
+  }
+
+  .button-group {
+    flex-direction: column;
+  }
+
+  #toggle-score, #toggle-weight {
+    width: 100%;
+    margin: 4px 0;
+  }
+
+  .controls {
+    padding: 15px;
+  }
+
+  #next {
+    max-width: 100%;
+  }
+}
