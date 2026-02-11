@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AWS Cloud Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="quiz-container">
+  <div id="quiz-ui">
+    <h1>AWS Cloud Practitioner CLF-C02</h1>
+
+    <div id="score-section">
+      <div id="score-text">0% (0/0)</div>
+      <div class="progress-bar">
+        <div id="progress-fill" style="width: 0%;"></div>
+      </div>
+      <button id="toggle-score">Hide Score</button>
+    </div>
+
+    <div id="question-box">
+      <h2 id="question">Loading...</h2>
+      <div id="options"></div>
+      <div id="answer-box"></div>
+    </div>
+
+    <p id="progress"></p>
+    <div class="controls">
+      <button id="next">Next</button>
+    </div>
+  </div>
+ <p id="my-github"><a href="https://github.com/Kumar-Aryan-99Pk/aws-clf-c02-quiz">⭐ THIS REPO</a></p>
+  <div id="result-screen" style="display: none;">
+    <h1>Quiz Complete</h1>
+    <div id="result-stats"></div>
+    <button id="retry-btn">Retry Quiz</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
