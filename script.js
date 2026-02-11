@@ -13,6 +13,7 @@ const answerBox = document.getElementById("answer-box");
 const scoreText = document.getElementById("score-text");
 const progressFill = document.getElementById("progress-fill");
 const toggleBtn = document.getElementById("toggle-score");
+const questionEl = document.getElementById("question");
 
 fetch("questions.json")
   .then(res => res.json())
@@ -151,3 +152,19 @@ function shuffleArray(array) {
     [array[i], array[j]] = [array[j], array[i]];
   }
 }
+
+let isBold = false;
+const weightBtn = document.getElementById("toggle-weight");
+
+
+weightBtn.onclick = () => {
+  isBold = !isBold;
+  
+  if (isBold) {
+    questionEl.classList.add("bold-mode");
+    weightBtn.innerText = "Decrease Weight";
+  } else {
+    questionEl.classList.remove("bold-mode");
+    weightBtn.innerText = "Increase Weight";
+  }
+};
