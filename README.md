@@ -26,4 +26,4 @@ A sleek, responsive, and customizable quiz application designed to help students
 | Desktop View | Mobile View |
 | :---: | :---: |
 | <img src="https://github.com/user-attachments/assets/b16688f8-ae4c-4243-93bd-526687082ec1" width="600" alt="Desktop View" /> | <img width="449" height="778" alt="image" src="https://github.com/user-attachments/assets/c8297b78-893f-49b2-ba92-67772252879f" />|
-<img width="1204" height="666" alt="image" src="https://github.com/user-attachments/assets/ee360753-9b90-4aa7-b464-892dbc0a32ca" />
+
